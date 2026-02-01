@@ -38,7 +38,7 @@ python upload_files --folder_id(обязательно) 1c-yBIE9QuueDhCU46cVumV0
 
 Для того чтобы найти ID нужно создать папку. После этого зайдите на Google Disk и в папку. В адрессной строке будет ID (выделенно синим):
 
-![alt text](image.png)
+<img width="597" height="26" alt="image" src="https://github.com/user-attachments/assets/61d141f8-e8e5-4001-9d24-30ea3f1e46c5" />
 
 ## Что нужно создать сделать, чтобы всё заработало?
 Для начала, создайте [проект на Google Disk](https://developers.google.com/workspace/drive/api/quickstart/python?hl=ru).
